@@ -51,6 +51,7 @@
   "name": "BioSpin Kft.",
   "description": "Saválló és szénacél berendezések, nyomástartó edények, biotechnológiai eszközök és présszerszámok tervezése, gyártása és karbantartása a vegyipar, gyógyszeripar és élelmiszeripar számára.",
   "url": "https://biospin.hu",
+  "image": "https://biospin.hu/assets/biospin-hero.png",
   "telephone": "+36 30 34 11 405",
   "email": "biospinkft@biospin.hu",
   "address": {
@@ -154,17 +155,6 @@
 }
 </script>
 
-<!-- ── Structured Data: BreadcrumbList ── -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": "https://biospin.hu/" }
-  ]
-}
-</script>
-
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
   :root {
@@ -263,7 +253,7 @@
     text-align: center; padding: 0 60px;
     opacity: 0; transform: scale(1.05); pointer-events: none;
     transition: opacity 0.8s ease, transform 0.8s ease;
-    background: url('assets/biospin-hero.png') bottom/cover no-repeat;
+    background: url('assets/biospin-hero.webp') bottom/cover no-repeat;
   }
   .hero-slide::before {
     content: ''; position: absolute; inset: 0;
@@ -354,6 +344,11 @@
   .carousel-item:hover .emoji { transform: scale(1.12); }
   .carousel-item h3      { color: var(--white); font-size: 22px; font-weight: 700; text-align: center; padding: 0 40px; }
   .carousel-item .brand  { color: var(--s500); font-size: 13px; margin-top: 12px; letter-spacing: 2px; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden;
+    clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
   /* Gallery hint overlay */
   .carousel-item .gallery-hint {
     position: absolute;
@@ -856,7 +851,79 @@
     <h2 class="section-title" id="products-title">Referencia Munkáink</h2>
   </div>
   <div class="carousel-wrap">
-    <div class="carousel-track" id="carousel-track"></div>
+    <div class="carousel-track" id="carousel-track">
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">desk</span></div>
+      <h3>Bútorok</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Az Ön elképzelései alapján, egyedi méretkere szabott rozsdamentes acél bútorokat tervezünk és gyártunk, akár speciális funkciókkal kiegészítve, szükség esetén tiszta- és steriltéri üzemi követelményeknek megfelelve.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">vaccines</span></div>
+      <h3>Injekció töltő üzemi eszközök</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Injekció töltő üzemi eszközök – Ampullák kezeléséhez, töltéséhez, tárolásához, szállításához steril, precíz kivitelben.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">dishwasher</span></div>
+      <h3>Mosogatók, eszközmosók</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Gyógyszergyártás során használt eszközök professzionális tisztításához speciális, validálható, dedikált vagy univerzális mosogatóeszközöket és kiegészítő feltéteket tervezünk és gyártunk. Megoldásaink biztosítják a hatósági előírások teljes körű betartását, miközben optimalizálják a hatékonyságot és a biztonságot a kritikus tisztítási folyamatokban.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">propane_tank</span></div>
+      <h3>Nyomástartó tartályok, nyomószűrők</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Saválló és rozsdamentes acélból készült nyomástartó tartályok – teljes dokumentációval, hatósági engedélyekkel. Nagy hatékonyságú nyomószűrők a termelékeny gyógyszeripari alapanyaggyártás igényeire szabva.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">mode_fan</span></div>
+      <h3>Oldatkészítők, keverős készülékek</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Oldatkészítő keverős készülékeink az Ön üzemi igényeihez igazodnak – testre szabott hatékonyság minden kihívásra.
+Kivitelek sokszínűsége:
+• Űrtartalom és csonkelrendezés egyszerűtől a komplexig az Ön specifikációjának megfelelően
+• Duplikált, fűthető, szigetelt opciók a tökéletes hőmérséklet szabályozáshoz.
+• Mobil változat a könnyű mozgathatósághoz, vagy fix telepítés a maximális hatékonysághoz.
+• Hatékony alsó vagy felső keverőmű, holttérmentes leürítés – gyors, tiszta, megbízható oldatkészítés.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">pill</span></div>
+      <h3>Tablettázó üzemi eszközök és gépek</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">A tablettázó üzemek egyik elsődleges kihívása a por állagú alapanyagok biztonságos, hatékony és kiporzás mentes kezelése, töltése, tárolása és továbbítása. Erre kínálunk átgondolt műszaki megoldásokat az üzemi igényeket kielégítve.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">background_grid_small</span></div>
+      <h3>Kézi sziták</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Saját fejlesztésű kézi sziták poranyagok hatékony szitálására, amelyek DN300-tól DN600-as méretig csatlakoztathatók hordókhoz vagy konténerekhez.
+
+Cserélhető betétes változat: Tisztítható, moduláris – gyors szétszerelés, minimális leállás.
+Dedikált változat: Kompakt, speciális igényekre szabott.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">heat</span></div>
+      <h3>Hőcserélők</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+    <div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)">
+      <div class="emoji"><span class="material-symbols-outlined">circle</span></div>
+      <h3>Polikarbonát csövek</h3>
+      <div class="brand">BIOSPIN KFT.</div>
+      <p class="sr-only">Polikarbonát csövek minden méretben, kis- és nagy mennyiségben.</p>
+      <div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>
+    </div>
+  </div>
     <button class="carousel-btn carousel-btn-prev" id="car-prev">‹</button>
     <button class="carousel-btn carousel-btn-next" id="car-next">›</button>
   </div>
@@ -922,7 +989,7 @@
 <footer class="footer" id="contact">
   <div class="footer-grid" id="footer-grid">
     <div>
-      <div class="footer-brand"><img src="assets/logo.svg" alt="BioSpin Kft." class="footer-logo"></div>
+      <div class="footer-brand"><img src="assets/logo.svg" alt="BioSpin Kft." class="footer-logo" loading="lazy"></div>
       <p>Acéltermékek, eszközök és berendezések tervezése, gyártása a vegyipari, gyógyszeripari és élelmiszeripari ágazatok számára. Megbízható partner a Dél-Alföldi Régióban.</p>
     </div>
     <div>
@@ -934,7 +1001,7 @@
         <a href="tel:+36303411405">+36 30 34 11 405</a><br>
         <span class="material-symbols-outlined">mail</span>
         <a href="mailto:biospinkft@biospin.hu">biospinkft@biospin.hu</a><br>
-        <a href="https://www.facebook.com/biospinkft/" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="fb-icon"> Facebook</a>
+        <a href="https://www.facebook.com/biospinkft/" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="fb-icon" loading="lazy"> Facebook</a>
       </div>
     </div>
     <div>
@@ -1059,7 +1126,7 @@ function populatePage() {
   // Footer
   document.getElementById('footer-grid').innerHTML = `
     <div>
-      <div class="footer-brand"><img src="assets/logo.svg" alt="BioSpin Kft." class="footer-logo"></div>
+      <div class="footer-brand"><img src="assets/logo.svg" alt="BioSpin Kft." class="footer-logo" loading="lazy"></div>
       <p>${T.footer.description}</p>
     </div>
     <div>
@@ -1068,7 +1135,7 @@ function populatePage() {
         <span class="material-symbols-outlined">location_on</span> <a href="${mapsUrl}" target="_blank" rel="noopener">${T.footer.contact.address}</a><br>
         <span class="material-symbols-outlined">phone_enabled</span> <a href="tel:${T.footer.contact.phone.replace(/\s/g,'')}">${T.footer.contact.phone}</a><br>
         <span class="material-symbols-outlined">mail</span> <a href="mailto:${T.footer.contact.email}">${T.footer.contact.email}</a><br>
-        <a href="https://www.facebook.com/biospinkft/" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="fb-icon"> Facebook</a>
+        <a href="https://www.facebook.com/biospinkft/" target="_blank" rel="noopener"><img src="assets/facebook.png" alt="Facebook" class="fb-icon" loading="lazy"> Facebook</a>
       </div>
     </div>
     <div>
@@ -1128,13 +1195,11 @@ let gIdx = 0;
 const track = document.getElementById('carousel-track');
 const cDots = document.getElementById('carousel-dots');
 
-gallery.forEach(g => {
-  const item = document.createElement('div');
-  item.className = 'carousel-item';
-  item.style.background = 'linear-gradient(135deg, #191A30, #282942)';
-  item.innerHTML = `<div class="emoji"><span class="material-symbols-outlined">${g.icon}</span></div><h3>${g.label}</h3><div class="brand">${TEXTS.products.carouselBrand}</div><div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div>`;
+// Replaces the server-rendered fallback markup (kept in sync for crawlers/no-JS) with the live, data-driven version.
+track.innerHTML = gallery.map(g => `<div class="carousel-item" style="background: linear-gradient(135deg, #191A30, #282942)"><div class="emoji"><span class="material-symbols-outlined">${g.icon}</span></div><h3>${g.label}</h3><div class="brand">${TEXTS.products.carouselBrand}</div>${g.description ? `<p class="sr-only">${g.description}</p>` : ''}<div class="gallery-hint">🔍 GALÉRIA MEGTEKINTÉSE</div></div>`).join('');
+[...track.children].forEach((item, i) => {
+  const g = gallery[i];
   if (g.gallery || g.localImages) item.addEventListener('click', () => openLightbox(g.label, g.gallery, g.description, g.localImages));
-  track.appendChild(item);
 });
 
 function renderCarousel() {
@@ -1240,20 +1305,36 @@ function showLbImage(idx) {
   lbImg.classList.remove('loaded');
   lbImg.style.display = 'none';
   lbError.style.display = 'none';
-  const tmp = new Image();
-  tmp.onload = () => {
-    lbImg.src = tmp.src;
+  const onLoaded = (src) => {
+    lbImg.src = src;
     lbImg.alt = lbTitle.textContent + ' – ' + (idx + 1) + '. kép';
     lbImg.style.display = 'block';
     lbImg.classList.add('loaded');
     lbLoading.style.display = 'none';
   };
-  tmp.onerror = () => {
+  const onFailed = () => {
     lbLoading.style.display = 'none';
     lbError.style.display = 'block';
     lbError.innerHTML = 'Nem sikerült betölteni a képet.';
   };
-  tmp.src = lbImages[idx];
+  // Local images ship pre-converted .webp siblings (much smaller); try those first
+  // and fall back to the original JPEG/PNG for browsers that can't decode WebP.
+  const original = lbImages[idx];
+  const webp = original.replace(/\.(jpe?g|png)$/i, '.webp');
+  const tmp = new Image();
+  tmp.onload = () => onLoaded(tmp.src);
+  if (webp !== original) {
+    tmp.onerror = () => {
+      const fallback = new Image();
+      fallback.onload = () => onLoaded(fallback.src);
+      fallback.onerror = onFailed;
+      fallback.src = original;
+    };
+    tmp.src = webp;
+  } else {
+    tmp.onerror = onFailed;
+    tmp.src = original;
+  }
   lbCounter.textContent = `${idx + 1} / ${lbImages.length}`;
   lbPrev.disabled = idx === 0;
   lbNext.disabled = idx === lbImages.length - 1;

@@ -76,13 +76,13 @@ const TEXTS = {
         icon: "desk",
         label: "Bútorok",
         description: "Az Ön elképzelései alapján, egyedi méretkere szabott rozsdamentes acél bútorokat tervezünk és gyártunk, akár speciális funkciókkal kiegészítve, szükség esetén tiszta- és steriltéri üzemi követelményeknek megfelelve.",
-        gallery: "https://ww.biospin.hu/cloud/s/fJpAzc765kCG3Qr"
+        gallery: "https://www.biospin.hu/cloud/s/fJpAzc765kCG3Qr"
       },
       {
         icon: "vaccines",
         label: "Injekció töltő üzemi eszközök",
         description: "Injekció töltő üzemi eszközök – Ampullák kezeléséhez, töltéséhez, tárolásához, szállításához steril, precíz kivitelben.",
-        gallery: "https://ww.biospin.hu/cloud/s/JxD8sr3YdYzaKGZ",
+        gallery: "https://www.biospin.hu/cloud/s/JxD8sr3YdYzaKGZ",
         localImages: [
           "assets/gallery/injekcio/DSC05588.JPG",
           "assets/gallery/injekcio/DSC05869.JPG",
@@ -101,7 +101,7 @@ const TEXTS = {
         icon: "dishwasher",
         label: "Mosogatók, eszközmosók",
         description: "Gyógyszergyártás során használt eszközök professzionális tisztításához speciális, validálható, dedikált vagy univerzális mosogatóeszközöket és kiegészítő feltéteket tervezünk és gyártunk. Megoldásaink biztosítják a hatósági előírások teljes körű betartását, miközben optimalizálják a hatékonyságot és a biztonságot a kritikus tisztítási folyamatokban.",
-        gallery: "https://ww.biospin.hu/cloud/s/jaETKJHxoFxNeAw",
+        gallery: "https://www.biospin.hu/cloud/s/jaETKJHxoFxNeAw",
         localImages: [
           "assets/gallery/Mosogato/20161020_152232.jpg",
           "assets/gallery/Mosogato/IMG_20260204_140555.jpg",
@@ -118,9 +118,9 @@ const TEXTS = {
         icon: "propane_tank",
         label: "Nyomástartó tartályok, nyomószűrők",
         description: "Saválló és rozsdamentes acélból készült nyomástartó tartályok – teljes dokumentációval, hatósági engedélyekkel. Nagy hatékonyságú nyomószűrők a termelékeny gyógyszeripari alapanyaggyártás igényeire szabva.",
-        gallery: "https://ww.biospin.hu/cloud/s/n4MZiKNTR6f3Ab5",
+        gallery: "https://www.biospin.hu/cloud/s/n4MZiKNTR6f3Ab5",
         localImages: [
-          "assets/gallery/Nyomastarto/1000literes duplikált szedőtartályok - PED.jpg",
+          "assets/gallery/Nyomastarto/IMG_szedotartaly.jpg",
           "assets/gallery/Nyomastarto/IMG_20190509_153250.jpg",
           "assets/gallery/Nyomastarto/IMG_20190509_153350.jpg",
           "assets/gallery/Nyomastarto/IMG_20190509_153636.jpg",
@@ -132,7 +132,7 @@ const TEXTS = {
         icon: "mode_fan",
         label: "Oldatkészítők, keverős készülékek",
         description: "Oldatkészítő keverős készülékeink az Ön üzemi igényeihez igazodnak – testre szabott hatékonyság minden kihívásra.\nKivitelek sokszínűsége:\n• Űrtartalom és csonkelrendezés egyszerűtől a komplexig az Ön specifikációjának megfelelően\n• Duplikált, fűthető, szigetelt opciók a tökéletes hőmérséklet szabályozáshoz.\n• Mobil változat a könnyű mozgathatósághoz, vagy fix telepítés a maximális hatékonysághoz.\n• Hatékony alsó vagy felső keverőmű, holttérmentes leürítés – gyors, tiszta, megbízható oldatkészítés.",
-        gallery: "https://ww.biospin.hu/cloud/s/bNRbdSns9gxY2zw",
+        gallery: "https://www.biospin.hu/cloud/s/bNRbdSns9gxY2zw",
         localImages: [
           "assets/gallery/Oldatkeszito/DSC05615.JPG",
           "assets/gallery/Oldatkeszito/DSC05617.JPG",
@@ -146,7 +146,7 @@ const TEXTS = {
         icon: "pill",
         label: "Tablettázó üzemi eszközök és gépek",
         description: "A tablettázó üzemek egyik elsődleges kihívása a por állagú alapanyagok biztonságos, hatékony és kiporzás mentes kezelése, töltése, tárolása és továbbítása. Erre kínálunk átgondolt műszaki megoldásokat az üzemi igényeket kielégítve.",
-        gallery: "https://ww.biospin.hu/cloud/s/5qD3ejabc2fEGKR",
+        gallery: "https://www.biospin.hu/cloud/s/5qD3ejabc2fEGKR",
         localImages: [
           "assets/gallery/Tablettazo/20161108_133019.jpg",
           "assets/gallery/Tablettazo/DSC06490.JPG",
@@ -168,7 +168,7 @@ const TEXTS = {
         icon: "background_grid_small",
         label: "Kézi sziták",
         description: "Saját fejlesztésű kézi sziták poranyagok hatékony szitálására, amelyek DN300-tól DN600-as méretig csatlakoztathatók hordókhoz vagy konténerekhez.\n\nCserélhető betétes változat: Tisztítható, moduláris – gyors szétszerelés, minimális leállás.\nDedikált változat: Kompakt, speciális igényekre szabott.",
-        gallery: "https://ww.biospin.hu/cloud/s/K7pXRNky7ZymBG2",
+        gallery: "https://www.biospin.hu/cloud/s/K7pXRNky7ZymBG2",
         localImages: [
           "assets/gallery/Kezi_szita/IMG_20200423_104857.jpg",
           "assets/gallery/Kezi_szita/IMG_20230508_102859.jpg"
@@ -177,7 +177,7 @@ const TEXTS = {
       {
         icon: "heat",
         label: "Hőcserélők",
-        gallery: "https://ww.biospin.hu/cloud/s/mryg4GcreeLNzLR",
+        gallery: "https://www.biospin.hu/cloud/s/mryg4GcreeLNzLR",
         localImages: [
           "assets/gallery/Hocserelo/IMG_20241119_111518.jpg",
           "assets/gallery/Hocserelo/IMG_20241206_110605.jpg"
@@ -187,7 +187,7 @@ const TEXTS = {
         icon: "circle",
         label: "Polikarbonát csövek",
         description: "Polikarbonát csövek minden méretben, kis- és nagy mennyiségben.",
-        gallery: "https://ww.biospin.hu/cloud/s/srn95RJXdfmjbF6",
+        gallery: "https://www.biospin.hu/cloud/s/srn95RJXdfmjbF6",
         localImages: [
           "assets/gallery/Polikarbonat/IMG_20211013_111323.jpg"
         ]
