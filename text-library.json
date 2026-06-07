@@ -1,0 +1,119 @@
+{
+  "topBar": {
+    "phone": "+36 30 34 11 405",
+    "address": "6750 Algyő, Külterület 01748/72 hrsz.",
+    "email": "info@biospin.hu"
+  },
+  "navbar": {
+    "brandName": "BIOSPIN",
+    "brandSub": "KFT.",
+    "links": ["KEZDŐLAP", "RÓLUNK", "SZOLGÁLTATÁSOK", "TERMÉKEINK", "KAPCSOLAT"]
+  },
+  "hero": {
+    "slides": [
+      {
+        "tag": "ÜDVÖZÖLJÜK A BIOSPIN KFT-NÉL",
+        "title": "Ipari Megoldások",
+        "description": "Saválló- és rozsdamentes acéltermékek, berendezések tervezése és gyártása a vegyipar, gyógyszeripar és élelmiszeripar számára.",
+        "buttonText": "AJÁNLATOT KÉREK",
+        "buttonLink": "#contact"
+      },
+      {
+        "tag": "30 ÉV TAPASZTALAT",
+        "title": "Precíziós Gyártás",
+        "description": "Saválló- és rozsdamentes acél alapanyagokból készült termékek, nyomástartó edények gyártása.",
+        "buttonText": "SZOLGÁLTATÁSAINK",
+        "buttonLink": "#services"
+      },
+      {
+        "tag": "TERVEZÉSTŐL A BEÜZEMELÉSIG",
+        "title": "Teljes Körű Szolgáltatás",
+        "description": "Automatizálás, irányítástechnika, helyszíni telepítés és karbantartás egyedi vagy keretszerződés alapján.",
+        "buttonText": "KAPCSOLAT",
+        "buttonLink": "#contact"
+      }
+    ]
+  },
+  "qualityStrip": [
+    "GMP-kompatibilis Kivitel",
+    "Saválló AISI 316L Acél",
+    "FDA/EU Gyógyszeripari Szabvány",
+    "2014/68/EU tanúsítvány",
+    "ISO Minőségbiztosítás"
+  ],
+  "about": {
+    "sectionTag": "RÓLUNK",
+    "sectionTitle": "Megbízható Ipari Partner",
+    "paragraphs": [
+      "Cégünk 18 éve stabilan működő családi vállalkozás, melyben alapítóink 30 éves gépgyártói tapasztalattal szolgálják ki megrendelőink egyedi igényeit. Saválló- és rozsdamentes acélból készült termékeket, eszközöket, berendezéseket tervezünk és gyártunk vegy-, gyógyszer- és élelmiszeripar számára. Széles alvállalkozói hálózatunkkal egyedi igényekre szabott, magas minőségű megoldásokat kínálunk."
+    ],
+    "cards": [
+      { "icon": "🕐", "title": "Folyamatos Elérhetőség", "description": "Egyedi vagy keretszerződés alapján" },
+      { "icon": "👷", "title": "Szakképzett Csapat", "description": "30 év tapasztalat" },
+      { "icon": "💰", "title": "Versenyképes Árak", "description": "Konzorciális együttműködés" },
+      { "icon": "🏆", "title": "Minőségbiztosítás", "description": "Magas műszaki színvonal" }
+    ]
+  },
+  "services": {
+    "sectionTag": "SZOLGÁLTATÁSAINK",
+    "sectionTitle": "Amivel Foglalkozunk",
+    "cards": [
+      { "icon": "🔬", "title": "Tervezés & Gyártás", "description": "Saválló- és rozsdamentes acél termékek, nyomástartó és nem nyomástartó berendezések egyedi tervezése és kooperációs gyártása." },
+      { "icon": "🛠️", "title": "Karbantartás & Javítás", "description": "Időszakos, eseti- és rendszeres javítási, karbantartási és felügyeleti tevékenységek ellátása helyszínen is." },
+      { "icon": "🧬", "title": "Biotechnológia", "description": "Biotechnológiai kísérleti eszközök tervezése, gyártmányfejlesztése és beüzemelése labormérettől fél üzemi méretig." },
+      { "icon": "⚡", "title": "Automatizálás", "description": "Irányítástechnikai, vezérlési és automatizálási feladatok megoldása a tervezéstől a beüzemelésig." }
+    ]
+  },
+  "products": {
+    "sectionTag": "TERMÉKEINK",
+    "sectionTitle": "Referencia Munkáink",
+    "carouselItems": [
+      { "icon": "⚙️", "label": "Bútorok" },
+      { "icon": "🏗️", "label": "Injekció töltő üzemi eszközök" },
+      { "icon": "🔧", "label": "Mosogatók eszközmosók" },
+      { "icon": "🧪", "label": "Nyomástartó tartályok, nyomószűrők" },
+      { "icon": "🔩", "label": "Oldatkészítők, keverős készülékek" },
+      { "icon": "⚡", "label": "Tablettázó üzemi eszközök és gépek" },
+      { "icon": "⚡", "label": "Kézi sziták" },
+      { "icon": "⚡", "label": "Hőcserélők" },
+      { "icon": "⚡", "label": "Polikarbonát csövek" }
+    ],
+    "carouselBrand": "BIOSPIN KFT."
+  },
+  "stats": [
+    { "value": 30, "label": "Év tapasztalat" },
+    { "value": 80, "label": "Elégedett Ügyfél" },
+    { "value": 1500, "label": "Elkészült projekt" }
+  ],
+  "whyUs": {
+    "sectionTag": "MIÉRT MINKET",
+    "sectionTitle": "Válasszon Bennünket",
+    "items": [
+      { "title": "Stabilitás", "description": "18 éve működő cég, folyamatos növekedéssel." },
+      { "title": "Konzorciális Erő", "description": "Célorientált alvállalkozói hálózat a Dél-Alföldi Régióban" },
+      { "title": "Teljes Vertikum", "description": "Tervezéstől a beüzemelésig és végátadásig" },
+      { "title": "Modern Eszközpark", "description": "A legmodernebb célorientált eszközökkel rendelkező üzem" },
+      { "title": "Helyszíni Szolgáltatás", "description": "Telepítés, beüzemelés, karbantartás a helyszínen" }
+    ],
+    "image": {
+      "icon": "🏭",
+      "name": "BioSpin Kft.",
+      "location": "Algyő, Hungary"
+    }
+  },
+  "footer": {
+    "brandName": "BIOSPIN KFT.",
+    "description": "Acéltermékek, eszközök és berendezések tervezése, gyártása a vegyipari, gyógyszeripari és élelmiszeripari ágazatok számára. Megbízható partner a Dél-Alföldi Régióban.",
+    "contact": {
+      "heading": "Elérhetőség",
+      "address": "6750 Algyő, Külterület 01748/72 hrsz.",
+      "phone": "+36 70 408 4412",
+      "email": "biospinkft@biospin.hu"
+    },
+    "quickLinks": {
+      "heading": "Gyors Linkek",
+      "items": ["Kezdőlap", "Szolgáltatások", "Termékeink", "Kapcsolat", "Támogatások"]
+    },
+    "copyright": "© 2026 BioSpin Kft. Minden jog fenntartva."
+  }
+}

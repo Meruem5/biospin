@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Force https://biospin.hu (no www, https) as the single canonical host.
+# Combining both conditions with [OR] collapses http+www into one redirect hop.
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.biospin\.hu [NC]
+RewriteRule ^(.*)$ https://biospin.hu/$1 [L,R=301]
